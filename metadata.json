@@ -1,0 +1,8 @@
+{
+  "name": "Clair",
+  "description": "Personal savings and budget tracking dashboard with interactive donut charts and percentage breakdowns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
